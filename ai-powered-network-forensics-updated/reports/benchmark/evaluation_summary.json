@@ -1,0 +1,74 @@
+{
+  "seed": 42,
+  "dataset_records": 2000,
+  "dataset_fields": 15,
+  "split_strategy": "stratified",
+  "split": {
+    "train": {
+      "records": 1200,
+      "portscan": 150,
+      "benign": 1050
+    },
+    "validation": {
+      "records": 400,
+      "portscan": 50,
+      "benign": 350
+    },
+    "test": {
+      "records": 400,
+      "portscan": 50,
+      "benign": 350
+    }
+  },
+  "selection": "Highest validation F1; test not used for model/threshold selection.",
+  "caveat": "Single dataset with unverified origin; shared traffic patterns/IPs across splits may inflate results. Not a real-world generalization estimate.",
+  "selected": {
+    "model": "IF normal-only",
+    "training": "BENIGN only (label-informed novelty)",
+    "threshold_selection": "validation F1 (label-informed)",
+    "threshold": 0.722586775883246,
+    "feature_count": 7,
+    "features": "Flow Duration; Total Fwd Packets; Total Backward Packets; Total Length of Fwd Packets; Total Length of Bwd Packets; Flow Bytes/s; Flow Packets/s",
+    "validation_f1": 1.0,
+    "elapsed_seconds": 0.14436654399992221,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "false_positive_rate": 0.0,
+    "roc_auc": 1.0,
+    "average_precision": 1.0,
+    "tn": 350,
+    "fp": 0,
+    "fn": 0,
+    "tp": 50
+  },
+  "baseline": {
+    "model": "IF baseline (2%)",
+    "training": "mixed (unsupervised fitting)",
+    "threshold_selection": "train 2% contamination",
+    "threshold": 0.5688869437106491,
+    "feature_count": 10,
+    "features": "Source Port; Destination Port; Protocol; Flow Duration; Total Fwd Packets; Total Backward Packets; Total Length of Fwd Packets; Total Length of Bwd Packets; Flow Bytes/s; Flow Packets/s",
+    "validation_f1": 0.25806451612903225,
+    "elapsed_seconds": 0.15515519500002029,
+    "accuracy": 0.875,
+    "precision": 0.5,
+    "recall": 0.12,
+    "f1": 0.1935483870967742,
+    "false_positive_rate": 0.017142857142857144,
+    "roc_auc": 0.8116571428571429,
+    "average_precision": 0.3889779737613697,
+    "tn": 344,
+    "fp": 6,
+    "fn": 44,
+    "tp": 6
+  },
+  "versions": {
+    "python": "3.12.16",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "scikit_learn": "1.8.0"
+  },
+  "timestamp_format": "%d/%m/%Y %H:%M:%S"
+}

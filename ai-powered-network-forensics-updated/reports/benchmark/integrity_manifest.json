@@ -1,0 +1,28 @@
+{
+  "created_utc": "2026-12-18T12:39:26.706554+00:00",
+  "mode": "benchmark",
+  "input_filename": "network_traffic.csv",
+  "input_size_bytes": 257052,
+  "input_sha256_before": "4ea953cb12e5b65fba3641936bf67561300b94604418f10e20060cddd6ae46e1",
+  "input_sha256_after": "4ea953cb12e5b65fba3641936bf67561300b94604418f10e20060cddd6ae46e1",
+  "input_unchanged": true,
+  "parameters": {
+    "seed": 42,
+    "split": "60/20/20",
+    "split_strategy": "stratified",
+    "timestamp_format": "%d/%m/%Y %H:%M:%S"
+  },
+  "outputs": {
+    "split_assignments.csv": "ab2115b5521833c5a893266b02d2d987afa3d306ac2e68f926e4a27d08b8bf2e",
+    "model_comparison.csv": "8b5bf9692e92ad303ea1acaaa3c37b4bd4c45935b97e2213a68c8b6b534d0571",
+    "test_predictions.csv": "f4e4f5205bd86a8eabafa54e753209eb1d8ae2278eaa8e53489c98f20e95393b",
+    "test_timeline.csv": "728423ee99800e314b837f9aeb3713682b27d4976fa347ef355af1ea66dc8e31",
+    "evaluation_summary.json": "4a5e5ae8999e6c47ccde32a17f5c8e413ba0af3ceb23020b879e5affb4872b9f",
+    "model_metrics.png": "8b7013e598519e02c51e2baef7dc59a25662464f66ef9b8804893fa53ef187ee",
+    "confusion_matrix.png": "9a12c66d55e8043210d87f63b8435bc4a5b14baa30991d4a2ec0b662eabce0d8",
+    "precision_recall.png": "c378f11efb5f95701c411960044aa4bf90c5393e2f0176e3a450582c5e27e116",
+    "test_timeline.png": "aa03678e1c8ddb04a961fcba83ef52142d6f99d45b5c604ee777143e95b1c86f",
+    "selected_model.joblib": "d1eaa7964af8837a428f10c91bdf9528f04d4200dd4ff5cda21fbffbc14d0b41"
+  },
+  "scope": "Hashes verify file integrity; this is not a complete legal chain of custody."
+}

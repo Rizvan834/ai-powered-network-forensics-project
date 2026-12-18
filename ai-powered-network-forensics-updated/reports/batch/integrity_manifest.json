@@ -1,0 +1,20 @@
+{
+  "created_utc": "2026-12-18T12:38:28.546160+00:00",
+  "mode": "batch",
+  "input_filename": "network_traffic.csv",
+  "input_size_bytes": 257052,
+  "input_sha256_before": "4ea953cb12e5b65fba3641936bf67561300b94604418f10e20060cddd6ae46e1",
+  "input_sha256_after": "4ea953cb12e5b65fba3641936bf67561300b94604418f10e20060cddd6ae46e1",
+  "input_unchanged": true,
+  "parameters": {
+    "contamination": 0.02,
+    "timestamp_format": "%d/%m/%Y %H:%M:%S",
+    "n_estimators": 100,
+    "random_state": 42
+  },
+  "outputs": {
+    "analysis_results.csv": "86b91736cd43fe02876bb3709a846ff4e909fd760883714da5ed7e9928690a50",
+    "timeline.csv": "a88ad284fe68fc4ccf6433d5e2957f88447f0b0c2ced476aff9de7e57ca7bace"
+  },
+  "scope": "Hashes verify file integrity; this is not a complete legal chain of custody."
+}

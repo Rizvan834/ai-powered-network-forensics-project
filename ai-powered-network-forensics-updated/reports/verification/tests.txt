@@ -1,0 +1,12 @@
+test_calibration_metrics (test_evidence.TestEvidenceAndEvaluation.test_calibration_metrics) ... ok
+test_explicit_timestamp_format (test_evidence.TestEvidenceAndEvaluation.test_explicit_timestamp_format) ... ok
+test_hash_and_manifest (test_evidence.TestEvidenceAndEvaluation.test_hash_and_manifest) ... ok
+test_identifiers_and_labels_excluded (test_evidence.TestEvidenceAndEvaluation.test_identifiers_and_labels_excluded) ... ok
+test_anomaly_detection (test_pipeline.TestNetworkForensics.test_anomaly_detection) ... ok
+test_load_sample_data (test_pipeline.TestNetworkForensics.test_load_sample_data) ... ok
+test_timeline_sorting (test_pipeline.TestNetworkForensics.test_timeline_sorting) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.425s
+
+OK

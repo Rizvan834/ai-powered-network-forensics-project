@@ -1,0 +1,20 @@
+{
+  "created_utc": "2026-12-18T12:38:26.995520+00:00",
+  "mode": "batch",
+  "input_filename": "sample_data.csv",
+  "input_size_bytes": 581,
+  "input_sha256_before": "1d452a10af3aa6c43ecdf962b055c44572e1697f824bf3a1d18c87fc08e7ef37",
+  "input_sha256_after": "1d452a10af3aa6c43ecdf962b055c44572e1697f824bf3a1d18c87fc08e7ef37",
+  "input_unchanged": true,
+  "parameters": {
+    "contamination": 0.02,
+    "timestamp_format": null,
+    "n_estimators": 100,
+    "random_state": 42
+  },
+  "outputs": {
+    "analysis_results.csv": "fcf7ff9f0e85c5c54dcb6a00120f9a914702f348e3cb498c56ed9ecca83a6b95",
+    "timeline.csv": "a3cb822b8943a8970acf4cf527c0b409a60d05c78c920ac9a0f7682f2c565266"
+  },
+  "scope": "Hashes verify file integrity; this is not a complete legal chain of custody."
+}
